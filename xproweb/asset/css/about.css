@@ -1,0 +1,57 @@
+
+        html { scroll-behavior: smooth; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; }
+        body { background: #081b29; color: #fff; }
+
+        /* Header */
+        .header {
+            position: fixed;
+            top: 0; left: 0; width: 100%;
+            padding: 15px 8%;
+            background-color: rgba(0,0,0,0.2);
+            display: flex; justify-content: space-between; align-items: center; gap: 60px;
+            z-index: 100; backdrop-filter: blur(8px);
+        }
+        .logo { font-size: 24px; color: #f1c40f; font-weight: 700; text-decoration: none; }
+        .navbar { display: flex; align-items: center; gap: 20px; position: absolute; left:35%; }
+        .navbar a { font-size: 18px; color: white; text-decoration: none; font-weight: 500; transition: 0.3s; }
+        .navbar a:hover, .navbar a.active, .signup-btn a:hover, .signup-btn { color: #f0b400; }
+        .signup-btn {
+            padding: 10px 16px; background: #f1c40f; color:#081b29; font-size: 20px;
+            font-weight: 600; border-radius: 8px; border: 2px solid #f1c40f;
+            transition: 0.3s; text-decoration: none; display: inline-block;
+        }
+        .signup-btn:hover { background: transparent; color: #f1c40f; }
+
+        /* About Section */
+        section { padding: 100px 10%; min-height: 100vh; }
+        .about { text-align: center; }
+        .about h2 { font-size: 36px; color: #17b1b1; margin-bottom: 30px; }
+        .about p { font-size: 18px; color: #cccccc; line-height: 1.8; margin-bottom: 40px; }
+
+        .about-content {
+            background-color: rgba(255, 255, 255, 0.03);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+            max-width: 900px;
+            margin: auto;
+            transition: 0.3s;
+        }
+        .about-content:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+        }
+
+        /* Footer */
+        .footer {
+            background: #081b29;
+            padding: 10px 20px;
+            text-align: center;
+            margin-top: 20px;
+        }
+        .footer .social-links a {
+            color: #fff; text-decoration: none; margin: 0 8px; transition: 0.3s;
+        }
+        .footer .social-links a:hover { color:#f1c40f; }
+        footer p { font-size: 14px; color: #ffffff; }

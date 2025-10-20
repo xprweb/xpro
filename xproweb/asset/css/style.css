@@ -1,0 +1,74 @@
+
+html { scroll-behavior: smooth; }
+* { margin: 0; padding: 0; box-sizing: border-box; font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif}
+/* body { color: #ededed; background: #025163; } */
+body {   background: #081b29; /* كحلي غامق */
+  color: #fff; }
+
+/* Header */
+.header { position: fixed;
+ top: 0; left: 0; width: 100%;
+  padding: 15px 8%; background-color: rgba(0,0,0,0.2);
+  display: flex; justify-content: space-between; align-items: center; gap: 60px; 
+  z-index: 100; backdrop-filter: blur(8px);
+}
+.logo { font-size: 24px; color: #f1c40f; ;font-weight: 700; text-decoration: none; }
+.navbar {  position: fixed;  display: flex; align-items: center; gap: 20px; position: absolute; left:35%;}
+.navbar a  {font-size: 18px; color: white; text-decoration: none; font-weight: 500; transition: 0.3s; }
+.navbar a:hover, .navbar a.active,.signup-btn a:hover , .signup-btn { color: #f0b400; }
+/* .signup-btn a { font-size: 18px; color: white; text-decoration: none; font-weight: 500; transition: 0.3s; } */
+.signup-btn {
+  padding: 10px 16px; background:    #f1c40f; color:#081b29; font-size: 20px;
+  font-weight: 600; border-radius: 8px; border: 2px solid   #f1c40f;
+  transition: 0.3s; text-decoration: none;
+  display: inline-block;
+}
+.signup-btn:hover { background: transparent; color: #f1c40f; }
+
+/* Sections */
+section { padding: 30px 10%; min-height: 100vh; }
+.home {
+  display: flex; align-items: center; justify-content: flex-start;
+  /* background: url('nana.jpg') no-repeat center center/cover; */
+}
+.home-content { max-width: 800px; }
+.home-content h1 { font-family: 'Cairo', sans-serif; color: #FFF; font-size: 56px; font-weight: 700; line-height: 1.5; margin: 20px 0px 0px 40px; }
+.home-content h3 { font-size: 32px; font-weight: 700; color: #f1c40f }
+.home-content p {font-family: 'Cairo', sans-serif;  color: #FFF; font-size: 35px; font-weight: 700; line-height: 1.5; margin: 20px 0px 20px 40px; }
+/* Footer */
+.footer {
+  background: #081b29 ;
+  padding: 10px 20px;
+  text-align: center;
+  margin-top: 20px;;
+}
+.footer .social-links a {
+  color: #fff; text-decoration: none; margin: 0 8px; transition: 0.3s;
+}
+.footer .social-links a:hover { color:#f1c40f; }
+
+
+footer p {
+  font-size: 14px;
+  color: #ffffff;
+} 
+/*---------*/
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  font-weight: 600;
+  transition: 0.3s;
+  margin: 10px 0 0 200px;
+}
+.one-img{
+  display: block;
+  margin: 30px auto 0 auto;
+  width: auto;
+  max-width: 300px;
+  height: 500px;
+  border-radius: 10px;
+ 
+}
+

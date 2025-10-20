@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <link rel="stylesheet" href="asset/css/login.css">
+
+ <title>Login XPRO</title>
+
+</head>
+<body>
+  <header class="header">
+    <a href="#" class="logo">XPRO</a>
+    <div class="auth-buttons">
+      <a href="index.html">Home</a>
+    </div>
+  </header>
+
+  <div class="main-container">
+    <div class="container">
+     
+      <div class="form-container">
+        <form onsubmit="event.preventDefault(); window.location.href='user.html';">
+          <h1>Sign In</h1>
+          <span>or use your account</span>
+          <input type="email" placeholder="Email" required>
+          <input type="password" placeholder="Enter your password" required>
+          <p><a href="#">Forgot Password?</a></p>
+          <button type="submit">Sign In</button>
+        </form>
+      </div>
+
+      
+      <div class="right-panel">
+        <h1>New here?</h1>
+        <p>Sign up and discover new opportunities!</p>
+        <button onclick="window.location.href='create.html'">Sign Up</button>
+      </div>
+    </div>
+  </div>
+
+  
+</body>
+</html>

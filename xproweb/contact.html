@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+     <title>contact XPRO</title>
+    <script src="asset/js/contact.js" defer></script>
+    <link rel="stylesheet" href="asset/css/Contact.css">
+
+    
+</head>
+<body>
+  <header class="header">
+    <a href="#" class="logo">XPRO</a>
+    <nav class="navbar">
+      <a href="index.html" >Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="#" class="active">Contact</a>
+    </nav>
+    <a class="signup-btn" onclick="location.href='login.html'">Login</a>
+  </header>
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-info">
+      <p>  Contact us directly via email or phone, or send your message below...</p>
+      <p> Email: xproprograme@email.com</p>
+      <p> Phone: +966 05 333# 333#</p>
+    </div>
+    <form class="contact-form" id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+      <div id="msg"></div> 
+    </form>
+  </section>
+
+ 
+</body>
+</html>

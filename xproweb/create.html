@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+ <title>Create XPRO</title>
+<link rel="stylesheet" href="asset/css/create.css">
+<script src="asset/js/create.js" defer></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+</style>
+</head>
+<body>
+  <header class="header">
+    <a href="#" class="logo">XPRO</a>
+    <div class="auth-buttons">
+      <a href="index.html" class="signup-btn-out">Home</a>
+      <a href="login.html" class="signup-btn">Back</a>
+    </div>
+  </header>
+ 
+  <div class="signup-container">
+    <h1>MyBrand</h1>
+    <h2>Create Your Account</h2>
+    <form id="registerForm">
+      <input type="text" placeholder="Full Name" required>
+      <input type="text" placeholder="Username" required>
+
+      <div class="email-group">
+        <input type="text" placeholder="Email Name" required>
+        <select>
+          <option value="@gmail.com">@gmail.com</option>
+          <option value="@hotmail.com">@hotmail.com</option>
+          <option value="@yahoo.com">@yahoo.com</option>
+        </select>
+      </div>
+      <input type="date" placeholder="Date of Birth" required>
+      <input type="text" placeholder="Discount Code (Optional)">
+     
+      <div class="phone-group">
+        <input type="text" placeholder="+Code" value="+" required>
+        <input type="tel" placeholder="Phone Number" required>
+      </div>
+      <select>
+        <option value="">Select Gender</option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+        <option value="other">Other</option>
+      </select>
+      <input type="text" placeholder="Country" required>
+      <input type="file" placeholder="Profile File" required>
+
+      <div class="password-row">
+        <div>
+          <input type="password" id="password" placeholder="Password" required>
+          <div id="passLengthMsg" class="msg"></div>
+        </div>
+        <div>
+          <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+          <div id="passMatchMsg" class="msg"></div>
+        </div>
+      </div>
+      <button type="submit" id="createBtn">Create Account</button>
+    </form>
+  </div>
+
+  <footer class="footer">
+  
+   <p> © 2025 XPRO. All rights reserved. No part of this website may be copied or republished without prior permission.</p>
+    
+    <div class="social-links">
+      <a href="#">Facebook</a> |
+      <a href="#">LinkedIn</a> |
+      <a href="#">Twitter</a>
+    </div>
+  </footer>
+</body>
+</html>

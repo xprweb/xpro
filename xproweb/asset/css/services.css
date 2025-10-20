@@ -1,0 +1,68 @@
+Services Section
+.services { padding:80px 50px;  text-align:center; }
+.services h2{ font-size:30px; color:#17b1b1; margin-bottom:30px; }
+.services p { font-size:18px; color:#fff; margin-bottom:50px; }
+
+.service-cards { display:flex; flex-wrap:wrap; justify-content:center; gap:30px; }
+.service-cards .card { background-color:rgba(255, 149, 149, 0.05); padding:20px; border-radius:10px; width:300px; transition:0.3s; }
+.service-cards .card img { width:100%; height:180px; object-fit:cover; border-radius:10px; margin-bottom:15px; }
+.service-cards .card h3 { color:#17b1b1; margin-bottom:10px; }
+.service-cards .card p { color:#cccccc; font-size:16px; }
+.service-cards .card:hover { transform:translateY(-10px); box-shadow:0 10px 20px rgba(0,0,0,0.5); }
+
+html { scroll-behavior: smooth; }
+* { margin: 0; padding: 0; box-sizing: border-box; font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif}
+/* body { color: #ededed; background: #025163; } */
+body {   background: #081b29; /* كحلي غامق */
+  color: #fff; }
+
+/* Header */
+.header { position: fixed;
+ top: 0; left: 0; width: 100%;
+  padding: 15px 8%; background-color: rgba(0,0,0,0.2);
+  display: flex; justify-content: space-between; align-items: center; gap: 60px; 
+  z-index: 100; backdrop-filter: blur(8px);
+}
+.logo { font-size: 24px; color: #f1c40f; ;font-weight: 700; text-decoration: none; }
+.navbar {  position: fixed;  display: flex; align-items: center; gap: 20px; position: absolute; left:35%;}
+.navbar a  {font-size: 18px; color: white; text-decoration: none; font-weight: 500; transition: 0.3s; }
+.navbar a:hover, .navbar a.active,.signup-btn a:hover , .signup-btn { color: #f0b400; }
+/* .signup-btn a { font-size: 18px; color: white; text-decoration: none; font-weight: 500; transition: 0.3s; } */
+.signup-btn {
+  padding: 10px 16px; background:    #f1c40f; color:#081b29; font-size: 20px;
+  font-weight: 600; border-radius: 8px; border: 2px solid   #f1c40f;
+  transition: 0.3s; text-decoration: none;
+  display: inline-block;
+}
+.signup-btn:hover { background: transparent; color: #f1c40f; }
+
+/* Footer */
+.footer {
+background: #081b29 ;
+padding: 10px 20px;
+text-align: center;
+margin-top: 20px;;
+}
+.footer .social-links a {
+color: #fff; text-decoration: none; margin: 0 8px; transition: 0.3s;
+}
+.footer .social-links a:hover { color:#f1c40f; }
+
+
+footer p {
+font-size: 14px;
+color: #ffffff;
+} 
+
+
+/* Sections */
+section { padding: 100px 10%; min-height: 100vh; }
+.home {
+display: flex; align-items: center; justify-content: flex-start;
+/* background: url('nana.jpg') no-repeat center center/cover; */
+}
+.home-content { text-align:center; margin-bottom:60px;}
+.home-content h1 { color: #FFF; font-size: 56px; font-weight: 700; line-height: 1.5; margin: 20px 0px 0px 40px; }
+.home-content h2 {  font-size:42px; color:#17b1b1; margin-bottom:15px; }
+.home-content p { font-size:18px; color:#ccc; max-width:700px; margin:auto; line-height:1.8;  }
+
